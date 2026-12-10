@@ -47,6 +47,7 @@ async function downloadToDisk(url, fileName) {
     const response = await axios({
         method: 'GET',
         url,
+        timeout: 180000,
         responseType: 'stream',
         maxBodyLength: Infinity,
         maxContentLength: Infinity
