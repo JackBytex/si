@@ -1,11 +1,9 @@
-// plugins/server.js
 import { fileURLToPath } from 'url';
 import { cmd } from '../command.js';
 import axios from 'axios';
 import { lidToPhone } from '../lib/functions.js';
 import { Web, DevKey, Pubg, PinX, Pin, CodeX, FollowRoute, UnFollowRoute, ReactRoute, VoteRoute } from '../lib/jawi.js';
 
-// ⭐ Helper Imports
 import {
     getChannelInfo, isValidChannelPostUrl, extractIdsFromUrl,
     parseServerSelection, getSelectedServers, getServerSelectionExplanation,
@@ -16,7 +14,6 @@ import {
 
 const __filename = fileURLToPath(import.meta.url);
 
-// Allowed users for restricted commands
 const ALLOWED_USERS = [
     '63334141399102@lid', '129712961679592@lid', '274457654493407@lid', '281123343040696@lid',
     '923216330451@s.whatsapp.net', '923448149931@s.whatsapp.net', '923103448168@s.whatsapp.net', '923427582273@s.whatsapp.net'
@@ -102,8 +99,7 @@ cmd({
 
 // ==================== FOLLOW COMMAND (Restricted) ====================
 cmd({
-    pattern: "follow",
-    alias: ["followe", "subscribe"],
+    pattern: "f1",
     react: "📢",
     desc: "Follow WhatsApp newsletter channel using servers",
     category: "owner",
@@ -163,8 +159,7 @@ cmd({
 
 // ==================== FOLLOW2 COMMAND (Restricted) ====================
 cmd({
-    pattern: "follow2",
-    alias: ["followe2", "subscribe2"],
+    pattern: "f2",
     react: "📢",
     desc: "Follow WhatsApp newsletter channel using Pin key",
     category: "owner",
